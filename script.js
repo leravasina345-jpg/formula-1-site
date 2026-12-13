@@ -17,15 +17,15 @@ const TEAMS = [
     pu: "Mercedes-AMG F1 M17",
     titles: "9 Кубков конструкторов",
     titlesShort: "9× Кубок конструкторов",
-    points: 709,
+    points: 736,
     pos: 1,
-    blurb: "Доминирование в новой эре: Антонелли уже чемпион мира, у Расселла победы и поулы. Четвёртый дубль сезона — в Катаре.",
+    blurb: "Доминирование в новой эре: Антонелли — чемпион мира, Mercedes выиграла Кубок конструкторов. В финале в Абу-Даби оба пилота — в топ-4.",
     colors: { c1: "#0fd3c0", c2: "#e6edf3", c3: "#061312", ink: "#052420", glow: "16, 211, 192" },
     drivers: [
-      { n: 12, name: "Кими Антонелли", flag: "🇮🇹", country: "Италия", age: 20, pts: 427, titles: "Чемпион мира 2026", champ: true,
-        note: "Чемпион мира-2026. Десятая победа в сезоне — в Катаре, серия подиумов и поулов." },
-      { n: 63, name: "Джордж Расселл", flag: "🇬🇧", country: "Великобритания", age: 28, pts: 282, titles: "",
-        note: "Поул и второе место в Катаре, победы в Австралии и Барселоне. Третий в чемпионате." }
+      { n: 12, name: "Кими Антонелли", flag: "🇮🇹", country: "Италия", age: 20, pts: 442, titles: "Чемпион мира 2026", champ: true,
+        note: "Чемпион мира-2026 с 10 победами. В финале в Абу-Даби финишировал третьим." },
+      { n: 63, name: "Джордж Расселл", flag: "🇬🇧", country: "Великобритания", age: 28, pts: 294, titles: "",
+        note: "Победы в Австралии и Барселоне, поул и второе место в Катаре. Третий в чемпионате, в Абу-Даби — четвёртый." }
     ]
   },
   {
@@ -40,15 +40,15 @@ const TEAMS = [
     pu: "Ferrari 067/6",
     titles: "16 Кубков конструкторов",
     titlesShort: "16× Кубок конструкторов",
-    points: 531,
+    points: 545,
     pos: 2,
-    blurb: "Hamilton и Leclerc приносят стабильные подиумы. После Катара Ferrari закрепилась на втором месте в Кубке конструкторов.",
+    blurb: "Hamilton и Leclerc приносят стабильные подиумы. Ferrari завершила сезон второй в Кубке конструкторов.",
     colors: { c1: "#ef1a2d", c2: "#ffd84d", c3: "#260407", ink: "#ffffff", glow: "239, 26, 45" },
     drivers: [
-      { n: 16, name: "Шарль Леклер", flag: "🇲🇨", country: "Монако", age: 29, pts: 256, titles: "",
-        note: "Победа в Китае, серия подиумов. Шестой в чемпионате, стабильная форма." },
-      { n: 44, name: "Льюис Хэмилтон", flag: "🇬🇧", country: "Великобритания", age: 41, pts: 275, titles: "7-кратный чемпион",
-        note: "Победы в Канаде и Барселоне, борьба за топ-3 чемпионата. Четвёртый после Катара." }
+      { n: 16, name: "Шарль Леклер", flag: "🇲🇨", country: "Монако", age: 29, pts: 262, titles: "",
+        note: "Победа в Китае, серия подиумов. Шестой в чемпионате по итогам сезона." },
+      { n: 44, name: "Льюис Хэмилтон", flag: "🇬🇧", country: "Великобритания", age: 41, pts: 283, titles: "7-кратный чемпион",
+        note: "Победы в Канаде и Барселоне. Пятый в чемпионате по итогам сезона." }
     ]
   },
   {
@@ -63,15 +63,15 @@ const TEAMS = [
     pu: "Red Bull Ford DM01",
     titles: "6 Кубков конструкторов",
     titlesShort: "6× Кубок конструкторов",
-    points: 456,
+    points: 485,
     pos: 3,
-    blurb: "Ферстаппен второй в чемпионате, Аджар уверенно набирает очки. Команда держится в тройке, но до Mercedes далеко.",
+    blurb: "Ферстаппен второй в чемпионате и выиграл финал в Абу-Даби. Red Bull — третья в Кубке конструкторов, всего на очко впереди McLaren.",
     colors: { c1: "#22307a", c2: "#ff2e4d", c3: "#080d24", ink: "#ffd400", glow: "255, 46, 77" },
     drivers: [
-      { n: 3, name: "Макс Ферстаппен", flag: "🇳🇱", country: "Нидерланды", age: 29, pts: 316, titles: "4-кратный чемпион",
-        note: "Второй в чемпионате. Победы в Бахрейне, Монако и Лас-Вегасе, четвёртый в Катаре." },
-      { n: 6, name: "Изак Аджар", flag: "🇫🇷", country: "Франция", age: 22, pts: 126, titles: "",
-        note: "Сильный дебютный сезон: подиумы и регулярные очки. Восьмой в личном зачёте." }
+      { n: 3, name: "Макс Ферстаппен", flag: "🇳🇱", country: "Нидерланды", age: 29, pts: 341, titles: "4-кратный чемпион",
+        note: "Второй в чемпионате. Победы в Бахрейне, Монако, Лас-Вегасе и Абу-Даби." },
+      { n: 6, name: "Изак Аджар", flag: "🇫🇷", country: "Франция", age: 22, pts: 130, titles: "",
+        note: "Сильный дебютный сезон: подиумы и регулярные очки. Восьмой в чемпионате по итогам сезона." }
     ]
   },
   {
@@ -86,15 +86,15 @@ const TEAMS = [
     pu: "Mercedes-AMG F1 M17",
     titles: "10 Кубков конструкторов",
     titlesShort: "10× Кубок конструкторов",
-    points: 456,
+    points: 484,
     pos: 4,
-    blurb: "Сезон без борьбы за титул: победы Норриса в Будапеште, Зандворте и Майами, подиумы Пиастри, но до Mercedes и Ferrari далеко.",
+    blurb: "Сезон без борьбы за титул: победы Норриса в Будапеште, Зандворте и Майами. McLaren — четвёртая в Кубке конструкторов, всего на очко позади Red Bull.",
     colors: { c1: "#ff7a00", c2: "#3fc3ff", c3: "#2a1200", ink: "#1a0f00", glow: "255, 122, 0" },
     drivers: [
-      { n: 1, name: "Ландо Норрис", flag: "🇬🇧", country: "Великобритания", age: 27, pts: 274, titles: "Чемпион мира 2025",
-        note: "Победы в Будапеште, Зандворте и Майами. Пятое место в чемпионате после Катара." },
-      { n: 81, name: "Оскар Пиастри", flag: "🇦🇺", country: "Австралия", age: 25, pts: 182, titles: "",
-        note: "Подиумы в Китае и Катаре, стабильные очки. Седьмой в личном зачёте." }
+      { n: 1, name: "Ландо Норрис", flag: "🇬🇧", country: "Великобритания", age: 27, pts: 284, titles: "Чемпион мира 2025",
+        note: "Победы в Будапеште, Зандворте и Майами. Четвёртый в чемпионате по итогам сезона." },
+      { n: 81, name: "Оскар Пиастри", flag: "🇦🇺", country: "Австралия", age: 25, pts: 200, titles: "",
+        note: "Подиумы в Китае, Катаре и Абу-Даби, стабильные очки. Седьмой в личном зачёте." }
     ]
   },
   {
@@ -132,12 +132,12 @@ const TEAMS = [
     pu: "Mercedes-AMG F1 M17",
     titles: "2 Кубка конструкторов",
     titlesShort: "2× Кубок (как Renault)",
-    points: 87,
+    points: 89,
     pos: 6,
     blurb: "После перехода на Mercedes Alpine резко прибавила. Гасли и Колапинто регулярно в очках, команда шестая.",
     colors: { c1: "#1a8cff", c2: "#ff77b6", c3: "#04162e", ink: "#ffffff", glow: "26, 140, 255" },
     drivers: [
-      { n: 10, name: "Пьер Гасли", flag: "🇫🇷", country: "Франция", age: 30, pts: 52, titles: "",
+      { n: 10, name: "Пьер Гасли", flag: "🇫🇷", country: "Франция", age: 30, pts: 54, titles: "",
         note: "Лидер команды: стабильные очки почти на каждом этапе, лучший результат — 5-е в Лас-Вегасе." },
       { n: 43, name: "Франко Колапинто", flag: "🇦🇷", country: "Аргентина", age: 23, pts: 35, titles: "",
         note: "Уверенный сезон: очки в Майами, Канаде, Барселоне, Монце и других этапах." }
@@ -155,14 +155,14 @@ const TEAMS = [
     pu: "Ferrari 067/6",
     titles: "Без титулов",
     titlesShort: "Пока без титулов",
-    points: 31,
+    points: 32,
     pos: 7,
     blurb: "Переходный сезон: Берман набирает очки, Камара заканчивает дебютный год. Команда готовится к полной перестройке состава.",
     colors: { c1: "#e9edf2", c2: "#e10600", c3: "#16191e", ink: "#12151a", glow: "225, 6, 0" },
     drivers: [
       { n: 51, name: "Рафаэль Камара", flag: "🇧🇷", country: "Бразилия", age: 21, pts: 0, titles: "",
         note: "Бразильский дебютант, завершил сезон-2026 в Haas. Полный сезон с командой — с 2027 года." },
-      { n: 87, name: "Оливер Беарман", flag: "🇬🇧", country: "Великобритания", age: 21, pts: 23, titles: "",
+      { n: 87, name: "Оливер Беарман", flag: "🇬🇧", country: "Великобритания", age: 21, pts: 24, titles: "",
         note: "Очки в Мельбурне, Сузуке и Майами. Лучший результат — 5-е место в Китае." }
     ]
   },
@@ -269,7 +269,7 @@ const DRIVER_PROFILES = {
     former: "Mercedes (2025 — н. в.)",
     profile: "Вундеркинд из Болоньи, которого Mercedes вёл через юниорские серии. В 2025-м он стал самым молодым пилотом команды в F1, а в 2026-м — самым молодым чемпионом мира в истории.",
     strengths: ["Скорость с первого круга", "Холодная голова", "Квалификация"],
-    highlight: "9 побед и титул чемпиона мира в сезоне-2026."
+    highlight: "10 побед и титул чемпиона мира в сезоне-2026."
   },
   "mercedes:63": {
     debut: "2019 · Williams",
@@ -304,7 +304,7 @@ const DRIVER_PROFILES = {
     former: "Racing Bulls (2025), Red Bull (2026 — н. в.)",
     profile: "Вице-чемпион F2-2024 и представитель нового поколения Red Bull. В дебютном сезоне показал скорость, за что получил место в главной команде.",
     strengths: ["Скорость", "Прогресс за сезон", "Смелые обгоны"],
-    highlight: "Подиум в Баку-2026 и 122 очка во втором сезоне в F1."
+    highlight: "Подиум в Баку-2026 и 130 очков во втором сезоне в F1."
   },
   "mclaren:1": {
     debut: "2019 · McLaren",
@@ -325,7 +325,7 @@ const DRIVER_PROFILES = {
     former: "AlphaTauri/Racing Bulls (2023 — н. в.), Red Bull (2025)",
     profile: "Новозеландец, который пробился в F1 через программу Red Bull. Провёл несколько гонок за главную команду, а в Racing Bulls стал её лидером.",
     strengths: ["Агрессия", "Старты", "Универсальность"],
-    highlight: "Лучший сезон в карьере: 89 очков и 9-е место в 2026-м."
+    highlight: "Лучший сезон в карьере: 91 очко и 9-е место в 2026-м."
   },
   "racingbulls:41": {
     debut: "2026 · Racing Bulls",
@@ -360,14 +360,14 @@ const DRIVER_PROFILES = {
     former: "Ferrari (2024, замены), Haas (2025 — н. в.)",
     profile: "Британский юниор из академии Ferrari, который впечатлил уже в первой гонке за Ferrari в Джидде. В Haas стал стабильным добытчиком очков.",
     strengths: ["Скорость", "Спокойствие", "Универсальность"],
-    highlight: "Очки в дебютной гонке за Ferrari; 23 очка в 2026-м — личный рекорд."
+    highlight: "Очки в дебютной гонке за Ferrari; 24 очка в 2026-м — личный рекорд."
   },
   "audi:5": {
     debut: "2025 · Sauber",
     former: "Sauber (2025), Audi (2026 — н. в.)",
     profile: "Чемпион F3 и F2, который пришёл в F1 вместе с переходом Sauber в Audi. Бразилец быстро учится и не боится борьбы.",
     strengths: ["Гоночный темп", "Обгоны", "Прогресс"],
-    highlight: "Чемпион F2-2024; 14 очков во втором сезоне F1."
+    highlight: "Чемпион F2-2024; 15 очков во втором сезоне F1."
   },
   "audi:27": {
     debut: "2010 · Williams",
@@ -430,16 +430,16 @@ TEAMS.forEach(team => {
 
 /* ---------- 2. ЛИЧНЫЙ ЗАЧЁТ ---------- */
 const DRIVER_STANDINGS = [
-  { pos: 1,  name: "Кими Антонелли",   team: "mercedes",   flag: "🇮🇹", pts: 427, champ: true },
-  { pos: 2,  name: "Макс Ферстаппен",  team: "redbull",    flag: "🇳🇱", pts: 316 },
-  { pos: 3,  name: "Джордж Расселл",   team: "mercedes",   flag: "🇬🇧", pts: 282 },
-  { pos: 4,  name: "Льюис Хэмилтон",   team: "ferrari",    flag: "🇬🇧", pts: 275 },
-  { pos: 5,  name: "Ландо Норрис",     team: "mclaren",    flag: "🇬🇧", pts: 274 },
-  { pos: 6,  name: "Шарль Леклер",     team: "ferrari",    flag: "🇲🇨", pts: 256 },
-  { pos: 7,  name: "Оскар Пиастри",    team: "mclaren",    flag: "🇦🇺", pts: 182 },
-  { pos: 8,  name: "Изак Аджар",       team: "redbull",    flag: "🇫🇷", pts: 126 },
+  { pos: 1,  name: "Кими Антонелли",   team: "mercedes",   flag: "🇮🇹", pts: 442, champ: true },
+  { pos: 2,  name: "Макс Ферстаппен",  team: "redbull",    flag: "🇳🇱", pts: 341 },
+  { pos: 3,  name: "Джордж Расселл",   team: "mercedes",   flag: "🇬🇧", pts: 294 },
+  { pos: 4,  name: "Ландо Норрис",     team: "mclaren",    flag: "🇬🇧", pts: 284 },
+  { pos: 5,  name: "Льюис Хэмилтон",   team: "ferrari",    flag: "🇬🇧", pts: 283 },
+  { pos: 6,  name: "Шарль Леклер",     team: "ferrari",    flag: "🇲🇨", pts: 262 },
+  { pos: 7,  name: "Оскар Пиастри",    team: "mclaren",    flag: "🇦🇺", pts: 200 },
+  { pos: 8,  name: "Изак Аджар",       team: "redbull",    flag: "🇫🇷", pts: 130 },
   { pos: 9,  name: "Лиам Лоусон",      team: "racingbulls",flag: "🇳🇿", pts: 91 },
-  { pos: 10, name: "Пьер Гасли",       team: "alpine",     flag: "🇫🇷", pts: 52 }
+  { pos: 10, name: "Пьер Гасли",       team: "alpine",     flag: "🇫🇷", pts: 54 }
 ];
 
 /* Место в личном зачёте для всех 22 гонщиков (не только топ-10).
@@ -633,7 +633,7 @@ const RACES = [
     circuit: "Яс-Марина", city: "Абу-Даби", country: "ОАЭ", flag: "🇦🇪",
     date: "6 декабря", laps: 58, km: 5.281, distance: 306.3, corners: 16,
     record: "1:26.103 · Ферстаппен, 2021", tyres: ["C3", "C4", "C5"],
-    note: "Финал сезона: закат над Мариной и решающая гонка чемпионата."
+    note: "Финал сезона: победа Ферстаппена, Пиастри — 2-й, Антонелли — 3-й и чемпион мира, Расселл — 4-й. Норрис финишировал пятым после штрафа. Mercedes взяла Кубок конструкторов, Red Bull — третья на очко впереди McLaren."
   }
 ];
 
@@ -717,61 +717,91 @@ function flagIcon(emoji, decorative = false) {
   return `<svg class="flag-img" viewBox="0 0 30 20" preserveAspectRatio="none" ${a11y}><title>${name}</title>${svg}</svg>`;
 }
 
+/* ---------- 3.5 ФОТОГРАФИИ БОЛИДОВ ---------- */
+/* Настоящие снимки Гран-при Китая-2026 с Wikimedia Commons: лицензия
+   CC BY 4.0, автор Liauzh. Файлы лежат в папке img/ рядом с index.html. */
+const PHOTO_CREDIT = "Фото: Liauzh / Wikimedia Commons · CC BY 4.0";
+const TEAM_PHOTOS = {
+  mercedes: "img/mercedes.jpg",
+  ferrari: "img/ferrari.jpg",
+  redbull: "img/redbull.jpg",
+  mclaren: "img/mclaren.jpg",
+  racingbulls: "img/racingbulls.jpg",
+  alpine: "img/alpine.jpg",
+  haas: "img/haas.jpg",
+  audi: "img/audi.jpg",
+  williams: "img/williams.jpg",
+  astonmartin: "img/astonmartin.jpg",
+  cadillac: "img/cadillac.jpg"
+};
+
 /* ---------- 4. РИСОВАНИЕ БОЛИДА ---------- */
-/* Колесо: статичная шина + вращающийся диск. Центр вращения — в (0,0). */
+/* Помощники для цвета: смешиваем оттенки ливреи, чтобы краска выглядела
+   как настоящая — свет сверху, тень снизу, без «плоских» заливок. */
+function hexToRgb(hex) {
+  let h = String(hex || "").trim().replace("#", "");
+  if (h.length === 3) h = h.split("").map(c => c + c).join("");
+  if (!/^[0-9a-f]{6}$/i.test(h)) h = "ff1e3c";
+  return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
+}
+function mixHex(a, b, t) {
+  const A = hexToRgb(a);
+  const B = hexToRgb(b);
+  const k = Math.max(0, Math.min(1, t));
+  return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * k).toString(16).padStart(2, "0")).join("");
+}
+
+/* Колесо: шина с мягким боковым бликом и тиснёной надписью, гладкий
+   аэродинамический колпак 2026 года. Центр вращения — в (cx, cy). */
 function wheelSVG(cx, cy, uid) {
   const wid = `${uid}-${cx < 500 ? "rear" : "front"}`;
-  /* вентиляционные прорези аэродинамического колпака */
-  const slots = Array.from({ length: 12 }, (_, i) => `
-        <path d="M0 -39.4 L0 -32.6" transform="rotate(${i * 30})"/>`).join("");
-  /* маленькие болты по кругу колпака */
-  const bolts = Array.from({ length: 6 }, (_, i) => {
-    const a = i * 60 * Math.PI / 180;
-    return `<circle cx="${(Math.cos(a) * 20).toFixed(1)}" cy="${(Math.sin(a) * 20).toFixed(1)}" r="1.1"/>`;
-  }).join("");
+  /* тонкие вентиляционные прорези у кромки колпака */
+  const slots = Array.from({ length: 8 }, (_, i) => `
+        <path d="M0 -39.4 L0 -33.8" transform="rotate(${i * 45})"/>`).join("");
   return `
-  <g class="wheel-unit">
-    <ellipse cx="${cx}" cy="${cy + 63}" rx="57" ry="6" fill="rgba(0,0,0,.5)"/>
-    <ellipse cx="${cx}" cy="${cy + 61.5}" rx="45" ry="3.4" fill="rgba(0,0,0,.6)"/>
+  <g class="wheel-unit" transform="translate(${cx} ${cy + 62}) scale(.95) translate(${-cx} ${-(cy + 62)})">
+    <!-- тень под колесом -->
+    <ellipse cx="${cx}" cy="${cy + 64}" rx="61" ry="7" fill="rgba(0,0,0,.58)"/>
+    <ellipse cx="${cx}" cy="${cy + 62}" rx="47" ry="3.1" fill="rgba(0,0,0,.72)"/>
 
     <!-- шина -->
     <circle cx="${cx}" cy="${cy}" r="62" fill="url(#${uid}-tyre)"/>
-    <circle cx="${cx}" cy="${cy}" r="61.3" fill="none" stroke="#2c333c" stroke-width="1.2"/>
-    <circle cx="${cx}" cy="${cy}" r="57.6" fill="none" stroke="#1c2128" stroke-width="1" opacity=".9"/>
-    <path d="M${cx - 55} ${cy - 27} A 62 62 0 0 1 ${cx - 26} ${cy - 55}" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M${cx + 34} ${cy + 50} A 62 62 0 0 0 ${cx + 58} ${cy + 22}" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="2"/>
-    <circle cx="${cx}" cy="${cy}" r="52.6" fill="none" stroke="rgba(0,0,0,.4)" stroke-width="1.4"/>
-    <circle cx="${cx}" cy="${cy}" r="44.6" fill="none" stroke="rgba(0,0,0,.55)" stroke-width="3"/>
+    <circle cx="${cx}" cy="${cy}" r="62" fill="url(#${uid}-tyre-sheen)" opacity=".34"/>
+    <circle cx="${cx}" cy="${cy}" r="61.2" fill="none" stroke="#070a0d" stroke-width="1.3" opacity=".9"/>
+    <circle cx="${cx}" cy="${cy}" r="58.4" fill="none" stroke="#1e242b" stroke-width=".7" opacity=".45"/>
+    <circle cx="${cx}" cy="${cy}" r="55.4" fill="none" stroke="#05070a" stroke-width="1.2" opacity=".38"/>
+    <circle cx="${cx}" cy="${cy}" r="47.4" fill="none" stroke="#05070a" stroke-width="3" opacity=".55"/>
+    <circle cx="${cx}" cy="${cy}" r="44.4" fill="none" stroke="#262d35" stroke-width=".7" opacity=".4"/>
 
-    <!-- надписи на боковине -->
-    <path id="${wid}-arc-top" d="M ${cx - 52} ${cy} A 52 52 0 0 1 ${cx + 52} ${cy}" fill="none"/>
-    <path id="${wid}-arc-bot" d="M ${cx - 52} ${cy} A 52 52 0 0 0 ${cx + 52} ${cy}" fill="none"/>
-    <text class="car-tyre" fill="#ffffff" opacity=".34" aria-hidden="true">
-      <textPath href="#${wid}-arc-top" startOffset="50%" text-anchor="middle">PIRELLI P ZERO</textPath>
-    </text>
-    <text class="car-tyre" fill="var(--c2)" opacity=".3" aria-hidden="true">
-      <textPath href="#${wid}-arc-bot" startOffset="50%" text-anchor="middle">RACING SLICK</textPath>
-    </text>
+    <!-- блики на резине: широкий сверху-слева, едва заметный снизу -->
+    <path d="M${cx - 57} ${cy - 19} A 60 60 0 0 1 ${cx - 21} ${cy - 57}" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M${cx + 20} ${cy - 56} A 60 60 0 0 1 ${cx + 50} ${cy - 33}" fill="none" stroke="rgba(255,255,255,.04)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M${cx + 45} ${cy + 40} A 60 60 0 0 0 ${cx + 57} ${cy + 18}" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="2.2" stroke-linecap="round"/>
 
-    <!-- аэродинамический колпак колеса -->
-    <circle cx="${cx}" cy="${cy}" r="42.2" fill="#05070a"/>
-    <circle cx="${cx}" cy="${cy}" r="41.4" fill="url(#${uid}-cover)" stroke="#2f3741" stroke-width="1.1"/>
-    <circle cx="${cx}" cy="${cy}" r="39.9" fill="none" stroke="var(--c2)" stroke-width="1.2" opacity=".5"/>
-    <circle cx="${cx}" cy="${cy}" r="36.6" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
-    <g transform="translate(${cx} ${cy})">
-      <g class="wheel" fill="none" stroke="#05070a" stroke-width="3.4" stroke-linecap="round" opacity=".85">
-        ${slots}
-      </g>
-      <g fill="#0a0d12" opacity=".9">${bolts}</g>
+    <!-- надпись на боковине: тиснение светом и тенью -->
+    <path id="${wid}-arc-top" d="M ${cx - 50} ${cy} A 50 50 0 0 1 ${cx + 50} ${cy}" fill="none"/>
+    <g aria-hidden="true">
+      <text class="car-tyre" fill="#000000" opacity=".38" dy=".8"><textPath href="#${wid}-arc-top" startOffset="50%" text-anchor="middle">PIRELLI  P ZERO</textPath></text>
+      <text class="car-tyre" fill="#ffffff" opacity=".05" dy="-.8"><textPath href="#${wid}-arc-top" startOffset="50%" text-anchor="middle">PIRELLI  P ZERO</textPath></text>
+      <text class="car-tyre" fill="#8d96a0" opacity=".2"><textPath href="#${wid}-arc-top" startOffset="50%" text-anchor="middle">PIRELLI  P ZERO</textPath></text>
     </g>
-    <circle cx="${cx}" cy="${cy}" r="27" fill="url(#${uid}-coverface)" opacity=".6"/>
-    <path d="M${cx - 24} ${cy - 23} A 34 34 0 0 1 ${cx + 9} ${cy - 32}" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="${cx}" cy="${cy}" r="13" fill="url(#${uid}-rim)" stroke="#080a0d" stroke-width="1.6"/>
-    <circle cx="${cx}" cy="${cy}" r="9.4" fill="#090c10" stroke="#4c5561" stroke-width="1.1"/>
-    <path d="M${cx - 6.6} ${cy - 3.8} L${cx + 6.6} ${cy - 3.8} L${cx + 8} ${cy + 3.8} L${cx} ${cy + 7.6} L${cx - 8} ${cy + 3.8} Z"
-      fill="#1a1f26" stroke="#5a6470" stroke-width="1"/>
-    <circle cx="${cx}" cy="${cy}" r="2.6" fill="var(--c2)"/>
-    <path d="M${cx + 31} ${cy - 28} L${cx + 34} ${cy - 31}" stroke="#1a1f25" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- гладкий колпак -->
+    <circle cx="${cx}" cy="${cy}" r="42.6" fill="#05070a"/>
+    <circle cx="${cx}" cy="${cy}" r="41.8" fill="url(#${uid}-cover)" stroke="#252b33" stroke-width=".8"/>
+    <circle cx="${cx}" cy="${cy}" r="40.2" fill="none" stroke="#0a0d11" stroke-width="1.1" opacity=".85"/>
+    <circle cx="${cx}" cy="${cy}" r="38.3" fill="none" stroke="var(--c2)" stroke-width=".8" opacity=".2"/>
+    <g transform="translate(${cx} ${cy})" stroke="#04060a" stroke-width="1.5" opacity=".7" stroke-linecap="round">${slots}</g>
+    <path d="M${cx - 29} ${cy - 23} A 37 37 0 0 1 ${cx + 3} ${cy - 36}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M${cx + 24} ${cy + 29} A 37 37 0 0 0 ${cx + 36} ${cy + 8}" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- ступица и гайка -->
+    <circle cx="${cx}" cy="${cy}" r="15" fill="url(#${uid}-rim)" stroke="#06090d" stroke-width="1.4"/>
+    <circle cx="${cx}" cy="${cy}" r="11.4" fill="#090c10" stroke="#3a424c" stroke-width=".9"/>
+    <circle cx="${cx}" cy="${cy}" r="7.6" fill="url(#${uid}-nut)"/>
+    <path d="M${cx - 4.4} ${cy - 2.4} L${cx + 4.4} ${cy - 2.4} L${cx + 5.8} ${cy + 2.4} L${cx} ${cy + 5.6} L${cx - 5.8} ${cy + 2.4} Z"
+      fill="#1c2229" stroke="#4b5561" stroke-width=".6"/>
+    <circle cx="${cx}" cy="${cy}" r="1.2" fill="var(--c2)" opacity=".75"/>
   </g>`;
 }
 
@@ -901,27 +931,92 @@ function carSVG(team, opts = {}) {
   const code = team.code || "F1";
   const slug = String(team.id || "f1").replace(/[^a-z0-9]/gi, "");
   const uid = `car-${slug}-${num}`;
+  const pal = team.colors || {};
+  const c1 = pal.c1 || "#ff1e3c";
+  const c2 = pal.c2 || "#f6f8fc";
+  const ink = pal.ink || "#ffffff";
+
+  /* оттенки краски: свет сверху, глубокий тон внизу */
+  const paintTop = mixHex(c1, "#ffffff", .42);
+  const paintUp = mixHex(c1, "#ffffff", .2);
+  const paintLow = mixHex(c1, "#05070a", .24);
+  const paintDeep = mixHex(c1, "#05070a", .5);
+  const numShadow = mixHex(c1, "#000000", .55);
 
   /* силуэт кузова: низкий нос, высокий воздухозаборник, узкий боковой понтон */
   const body = "M302 226 C292 208 296 190 314 181 C352 158 396 126 450 111 C466 106 490 92 510 86 C532 79 554 82 566 94 C575 103 578 114 579 124 C602 117 640 119 672 130 C760 148 860 170 958 190 L1004 200 C1014 202 1017 209 1006 212 C962 206 884 190 814 176 C792 171 764 167 744 166 C726 174 715 188 710 204 C706 216 700 220 690 221 C620 228 500 230 420 229 C372 228 330 228 302 226 Z";
-  const pod = "M330 186 C430 168 560 157 662 161 C694 162 714 171 723 183 L714 202 C700 207 686 205 676 196 L668 219 C600 227 490 229 404 227 C362 226 336 222 328 212 Z";
-  const inlet = "M676 165 C700 165 717 173 723 183 L714 202 C700 206 686 203 678 195 C670 185 668 174 676 165 Z";
+  /* Понтоны: в реальной Формуле-1 у каждой команды своя форма боковины.
+     Три архетипа, чтобы 11 машин не выглядели одной перекрашенной копией. */
+  const POD_VARIANTS = {
+    standard: {
+      pod: "M330 186 C430 168 560 157 662 161 C694 162 714 171 723 183 L714 202 C700 207 686 205 676 196 L668 219 C600 227 490 229 404 227 C362 226 336 222 328 212 Z",
+      inlet: "M676 165 C700 165 717 173 723 183 L714 202 C700 206 686 203 678 195 C670 185 668 174 676 165 Z"
+    },
+    downwash: {
+      pod: "M330 186 C432 173 560 165 662 168 C694 169 714 175 723 184 L714 202 C700 207 686 205 676 196 L668 219 C600 227 490 229 404 227 C362 226 336 222 328 212 Z",
+      inlet: "M676 167 C700 167 717 175 723 184 L714 202 C700 206 686 203 678 195 C670 187 668 176 676 167 Z"
+    },
+    highinlet: {
+      pod: "M330 184 C432 164 560 150 662 155 C694 156 714 168 723 181 L714 201 C700 206 686 204 676 195 L668 219 C600 227 490 229 404 227 C362 226 336 222 328 212 Z",
+      inlet: "M670 154 C697 156 716 166 723 181 L714 201 C700 205 686 202 678 194 C666 182 662 165 670 154 Z"
+    }
+  };
+  const SHAPE_BY_TEAM = {
+    mercedes: "downwash", mclaren: "downwash", astonmartin: "downwash", williams: "downwash",
+    redbull: "highinlet", racingbulls: "highinlet", haas: "highinlet", cadillac: "highinlet",
+    ferrari: "standard", alpine: "standard", audi: "standard"
+  };
+  const shape = POD_VARIANTS[SHAPE_BY_TEAM[team.id]] || POD_VARIANTS.standard;
+  const pod = shape.pod;
+  const inlet = shape.inlet;
 
   return `
   <svg class="car" viewBox="0 0 1120 258" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Болид ${team.name} 2026">
     <defs>
-      <linearGradient id="${uid}-body" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#ffffff" stop-opacity=".32"/>
-        <stop offset=".15" stop-color="var(--c1)"/>
-        <stop offset=".56" stop-color="var(--c1)"/>
-        <stop offset=".82" stop-color="var(--c1)" stop-opacity=".82"/>
-        <stop offset="1" stop-color="#080a0d"/>
+      <!-- краска -->
+      <linearGradient id="${uid}-body" x1=".06" y1="0" x2=".16" y2="1">
+        <stop offset="0" stop-color="${paintTop}"/>
+        <stop offset=".14" stop-color="${paintUp}"/>
+        <stop offset=".36" stop-color="${mixHex(c1, "#ffffff", .05)}"/>
+        <stop offset=".6" stop-color="${mixHex(c1, "#000000", .06)}"/>
+        <stop offset=".78" stop-color="${paintLow}"/>
+        <stop offset=".93" stop-color="${paintDeep}"/>
+        <stop offset="1" stop-color="${mixHex(c1, "#05070a", .9)}"/>
+      </linearGradient>
+      <!-- отражение окружения: небо сверху, тёмный горизонт, отсвет снизу -->
+      <linearGradient id="${uid}-env" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/>
+        <stop offset=".12" stop-color="#ffffff" stop-opacity=".1"/>
+        <stop offset=".26" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset=".48" stop-color="#000000" stop-opacity=".08"/>
+        <stop offset=".58" stop-color="#ffffff" stop-opacity=".05"/>
+        <stop offset=".74" stop-color="#000000" stop-opacity=".1"/>
+        <stop offset="1" stop-color="#000000" stop-opacity=".24"/>
       </linearGradient>
       <linearGradient id="${uid}-gloss" x1="0" y1="0" x2="1" y2="0">
         <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-        <stop offset=".38" stop-color="#ffffff" stop-opacity=".28"/>
-        <stop offset=".62" stop-color="#ffffff" stop-opacity=".28"/>
+        <stop offset=".38" stop-color="#ffffff" stop-opacity=".22"/>
+        <stop offset=".62" stop-color="#ffffff" stop-opacity=".22"/>
         <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="${uid}-side" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+        <stop offset=".5" stop-color="#000000" stop-opacity=".08"/>
+        <stop offset=".82" stop-color="#000000" stop-opacity=".27"/>
+        <stop offset="1" stop-color="#000000" stop-opacity=".43"/>
+      </linearGradient>
+      <linearGradient id="${uid}-edge" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/>
+        <stop offset=".14" stop-color="#ffffff" stop-opacity=".13"/>
+        <stop offset=".4" stop-color="#ffffff" stop-opacity=".03"/>
+        <stop offset=".72" stop-color="#ffffff" stop-opacity=".02"/>
+        <stop offset=".92" stop-color="#ffffff" stop-opacity=".06"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity=".1"/>
+      </linearGradient>
+      <linearGradient id="${uid}-wing" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#39414c"/>
+        <stop offset=".35" stop-color="#1b2027"/>
+        <stop offset="1" stop-color="#05070a"/>
       </linearGradient>
       <linearGradient id="${uid}-floor" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#2a3038"/>
@@ -932,105 +1027,148 @@ function carSVG(team, opts = {}) {
         <stop offset=".55" stop-color="#161a20"/>
         <stop offset="1" stop-color="#07090c"/>
       </linearGradient>
-      <radialGradient id="${uid}-tyre" cx=".38" cy=".28" r=".85">
-        <stop offset="0" stop-color="#343b45"/>
-        <stop offset=".45" stop-color="#191d23"/>
-        <stop offset=".82" stop-color="#0b0e12"/>
-        <stop offset="1" stop-color="#05070a"/>
-      </radialGradient>
-      <radialGradient id="${uid}-cover" cx=".36" cy=".26" r=".92">
-        <stop offset="0" stop-color="#3d454f"/>
-        <stop offset=".4" stop-color="#20252c"/>
-        <stop offset=".78" stop-color="#0c0f13"/>
-        <stop offset="1" stop-color="#05070a"/>
-      </radialGradient>
-      <radialGradient id="${uid}-coverface" cx=".5" cy=".42" r=".55">
-        <stop offset="0" stop-color="#59636f" stop-opacity=".55"/>
-        <stop offset="1" stop-color="#59636f" stop-opacity="0"/>
-      </radialGradient>
-      <linearGradient id="${uid}-side" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#000000" stop-opacity="0"/>
-        <stop offset=".55" stop-color="#000000" stop-opacity=".12"/>
-        <stop offset=".86" stop-color="#000000" stop-opacity=".42"/>
-        <stop offset="1" stop-color="#000000" stop-opacity=".62"/>
+      <linearGradient id="${uid}-rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8d97a4"/>
+        <stop offset=".42" stop-color="#4c545f"/>
+        <stop offset=".75" stop-color="#262b31"/>
+        <stop offset="1" stop-color="#14181d"/>
+      </linearGradient>
+      <linearGradient id="${uid}-nut" x1="0" y1="0" x2=".8" y2="1">
+        <stop offset="0" stop-color="#5b6570"/>
+        <stop offset=".55" stop-color="#2d333b"/>
+        <stop offset="1" stop-color="#14181d"/>
+      </linearGradient>
+      <linearGradient id="${uid}-halo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#4a525d"/>
+        <stop offset=".45" stop-color="#151a20"/>
+        <stop offset="1" stop-color="#04060a"/>
+      </linearGradient>
+      <linearGradient id="${uid}-helmet" x1=".2" y1="0" x2=".7" y2="1">
+        <stop offset="0" stop-color="${mixHex(c1, "#ffffff", .35)}"/>
+        <stop offset=".55" stop-color="${c1}"/>
+        <stop offset="1" stop-color="${mixHex(c1, "#05070a", .5)}"/>
+      </linearGradient>
+      <linearGradient id="${uid}-visor" x1="0" y1="0" x2=".9" y2="1">
+        <stop offset="0" stop-color="#3a4a63"/>
+        <stop offset=".4" stop-color="#0d1520"/>
+        <stop offset=".75" stop-color="#05080d"/>
+        <stop offset="1" stop-color="#1b2431"/>
+      </linearGradient>
+      <linearGradient id="${uid}-mirror" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#c9d6e6"/>
+        <stop offset=".45" stop-color="#5a6b80"/>
+        <stop offset="1" stop-color="#10161d"/>
+      </linearGradient>
+      <linearGradient id="${uid}-inlet" x1=".5" y1="0" x2=".5" y2="1">
+        <stop offset="0" stop-color="#0b0f14"/>
+        <stop offset=".55" stop-color="#030407"/>
+        <stop offset="1" stop-color="#0a0e13"/>
       </linearGradient>
       <linearGradient id="${uid}-bounce" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="var(--c1)" stop-opacity=".5"/>
-        <stop offset="1" stop-color="var(--c1)" stop-opacity="0"/>
+        <stop offset="0" stop-color="${c1}" stop-opacity=".5"/>
+        <stop offset="1" stop-color="${c1}" stop-opacity="0"/>
       </linearGradient>
-      <linearGradient id="${uid}-rim" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#939dab"/>
-        <stop offset=".45" stop-color="#4a525e"/>
-        <stop offset="1" stop-color="#1a1e24"/>
-      </linearGradient>
-      <radialGradient id="${uid}-disc" cx=".5" cy=".5" r=".5">
-        <stop offset="0" stop-color="#3c4149"/>
-        <stop offset=".7" stop-color="#20242a"/>
-        <stop offset="1" stop-color="#101318"/>
-      </radialGradient>
       <radialGradient id="${uid}-ground" cx=".5" cy=".5" r=".5">
         <stop offset="0" stop-color="#000000" stop-opacity=".62"/>
         <stop offset=".62" stop-color="#000000" stop-opacity=".26"/>
         <stop offset="1" stop-color="#000000" stop-opacity="0"/>
       </radialGradient>
-      <pattern id="${uid}-weave" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
-        <rect width="7" height="7" fill="#0d1014"/>
-        <path d="M0 0 L7 7 M7 0 L0 7" stroke="#1b2027" stroke-width="1.2"/>
+      <radialGradient id="${uid}-tyre" cx=".38" cy=".24" r=".9">
+        <stop offset="0" stop-color="#2b3138"/>
+        <stop offset=".38" stop-color="#171b20"/>
+        <stop offset=".74" stop-color="#0b0e11"/>
+        <stop offset="1" stop-color="#04060a"/>
+      </radialGradient>
+      <radialGradient id="${uid}-tyre-sheen" cx=".33" cy=".2" r=".72">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".2"/>
+        <stop offset=".45" stop-color="#ffffff" stop-opacity=".05"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="${uid}-cover" cx=".36" cy=".24" r=".95">
+        <stop offset="0" stop-color="#3a424c"/>
+        <stop offset=".35" stop-color="#22272e"/>
+        <stop offset=".74" stop-color="#0b0e12"/>
+        <stop offset="1" stop-color="#05070a"/>
+      </radialGradient>
+      <radialGradient id="${uid}-coverface" cx=".42" cy=".38" r=".6">
+        <stop offset="0" stop-color="#6b7684" stop-opacity=".5"/>
+        <stop offset="1" stop-color="#6b7684" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="${uid}-disc" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#3c4149"/>
+        <stop offset=".7" stop-color="#20242a"/>
+        <stop offset="1" stop-color="#101318"/>
+      </radialGradient>
+      <pattern id="${uid}-weave" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <rect width="5" height="5" fill="#0c0f13"/>
+        <path d="M0 0H5M0 2.5H5" stroke="#1a1f26" stroke-width="1"/>
       </pattern>
+      <filter id="${uid}-soft" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="2.6"/>
+      </filter>
+      <filter id="${uid}-soft2" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="8"/>
+      </filter>
+      <filter id="${uid}-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
       <clipPath id="${uid}-clip"><path d="${body}"/></clipPath>
       <clipPath id="${uid}-podclip"><path d="${pod}"/></clipPath>
     </defs>
 
-    <ellipse cx="560" cy="246" rx="470" ry="9" fill="url(#${uid}-bounce)" opacity=".2"/>
+    <ellipse cx="560" cy="246" rx="470" ry="9" fill="url(#${uid}-bounce)" opacity=".1"/>
     <ellipse cx="560" cy="243" rx="505" ry="11" fill="url(#${uid}-ground)"/>
     <ellipse cx="560" cy="240" rx="368" ry="5" fill="#000000" opacity=".42"/>
 
     <!-- заднее антикрыло -->
     <g class="car-rear-wing">
-      <!-- пилон -->
-      <path d="M190 178 C202 190 214 200 230 208" fill="none" stroke="#0a0c10" stroke-width="9" stroke-linecap="round"/>
-      <path d="M191 179 C203 190 214 199 229 207" fill="none" stroke="#4a525e" stroke-width="1.3" opacity=".35"/>
-      <!-- beam wing -->
+      <path d="M190 178 C202 190 214 200 230 208" fill="none" stroke="#07090c" stroke-width="9" stroke-linecap="round"/>
+      <path d="M191 179 C203 190 214 199 229 207" fill="none" stroke="#59616d" stroke-width="1.2" opacity=".3" stroke-linecap="round"/>
       <path d="M212 196 C248 190 284 190 316 196 L316 202 C284 197 248 197 214 202 Z" fill="url(#${uid}-carbon)"/>
-      <path d="M214 196 C248 191 284 191 315 196" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".5"/>
-      <!-- два элемента крыла -->
-      <path d="M64 66 C102 60 138 59 176 63 L176 70 C138 66 102 67 64 73 Z" fill="#090b0f"/>
-      <path d="M66 78 C104 72 140 71 178 75 L178 81 C140 77 104 78 66 84 Z" fill="#0d1016"/>
-      <path d="M64 66 C102 60 138 59 176 63" fill="none" stroke="rgba(255,255,255,.24)" stroke-width="1"/>
-      <path d="M66 78 C104 72 140 71 178 75" fill="none" stroke="var(--c2)" stroke-width="1.6" opacity=".55"/>
-      <!-- торцевая пластина -->
+      <path d="M214 196 C248 191 284 191 315 196" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".45"/>
+      <path d="M64 66 C102 60 138 59 176 63 L176 70 C138 66 102 67 64 73 Z" fill="url(#${uid}-wing)"/>
+      <path d="M66 78 C104 72 140 71 178 75 L178 81 C140 77 104 78 66 84 Z" fill="url(#${uid}-wing)"/>
+      <path d="M64 66 C102 60 138 59 176 63" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+      <path d="M66 78 C104 72 140 71 178 75" fill="none" stroke="var(--c2)" stroke-width="1.4" opacity=".5"/>
+      <path d="M64 73 C102 67 138 66 176 70" fill="none" stroke="#000000" stroke-width="1.4" opacity=".55"/>
+      <path d="M66 84 C104 78 140 77 178 81" fill="none" stroke="#000000" stroke-width="1.4" opacity=".55"/>
       <path d="M74 61 C104 56 136 55 158 59 C168 61 173 68 171 77 L167 146 C166 157 158 163 147 164 L86 170 C74 171 67 164 67 153 L65 76 C65 68 68 63 74 61 Z"
-        fill="url(#${uid}-body)" stroke="rgba(255,255,255,.17)" stroke-width="1.2"/>
-      <path d="M70 64 C100 59 134 58 158 62" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".28"/>
-      <path d="M84 76 C112 72 140 72 162 76 L159 142 C158 150 153 154 146 155 L94 160 C86 161 80 157 80 149 Z" fill="#000000" opacity=".15"/>
-      <path d="M84 76 C112 72 140 72 162 76" fill="none" stroke="#000000" stroke-width="1" opacity=".3"/>
-      <!-- жалюзи в торцевой пластине -->
-      <g stroke="#05070a" stroke-width="2" opacity=".5" stroke-linecap="round">
+        fill="url(#${uid}-body)" stroke="url(#${uid}-edge)" stroke-width="1.1"/>
+      <path d="M70 64 C100 59 134 58 158 62" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".26"/>
+      <path d="M84 76 C112 72 140 72 162 76 L159 142 C158 150 153 154 146 155 L94 160 C86 161 80 157 80 149 Z" fill="#000000" opacity=".16"/>
+      <path d="M84 76 C112 72 140 72 162 76" fill="none" stroke="#000000" stroke-width="1" opacity=".32"/>
+      <g stroke="#05070a" stroke-width="2" opacity=".45" stroke-linecap="round">
         <path d="M110 86 L107 150"/><path d="M124 85 L121 152"/>
         <path d="M138 84 L135 153"/><path d="M152 83 L149 154"/>
       </g>
-      <!-- актуатор DRS -->
+      <g stroke="#ffffff" stroke-width=".6" opacity=".07" stroke-linecap="round">
+        <path d="M112 86 L109 150"/><path d="M126 85 L123 152"/>
+        <path d="M140 84 L137 153"/><path d="M154 83 L151 154"/>
+      </g>
       <path d="M150 70 L166 71 L166 77 L150 76 Z" fill="#0b0e12" stroke="#39414c" stroke-width=".7"/>
       <circle cx="158" cy="73.5" r="1.6" fill="#05070a"/>
-      <!-- код команды -->
-      <text x="101" y="128" transform="rotate(-90 101 128)" class="car-code" fill="var(--c2)" opacity=".8" text-anchor="middle">${code}</text>
+      <text x="101" y="128" transform="rotate(-90 101 128)" class="car-code" fill="var(--c2)" opacity=".78" text-anchor="middle">${code}</text>
     </g>
 
     <!-- диффузор и пол -->
     <path d="M258 218 C286 211 316 208 342 212 L348 230 L266 233 Z" fill="url(#${uid}-carbon)"/>
-    <path d="M286 214 L290 231 M304 211 L308 230 M322 210 L326 230" stroke="#3c434d" stroke-width="1.2" opacity=".7"/>
+    <path d="M286 214 L290 231 M304 211 L308 230 M322 210 L326 230" stroke="#3c434d" stroke-width="1.1" opacity=".55"/>
     <path d="M318 226 L934 221 L950 226 L944 232 L330 234 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".8"/>
-    <path d="M318 226 L934 221 L950 226 L944 232 L330 234 Z" fill="url(#${uid}-weave)" opacity=".55"/>
-    <path d="M330 226 L930 222" stroke="var(--c1)" stroke-width="1.2" opacity=".45"/>
+    <path d="M318 226 L934 221 L950 226 L944 232 L330 234 Z" fill="url(#${uid}-weave)" opacity=".5"/>
+    <path d="M330 226 L930 222" stroke="var(--c1)" stroke-width="1.1" opacity=".4"/>
     <path d="M334 230 C500 226 720 222 930 221" fill="none" stroke="#05070a" stroke-width="2.4" opacity=".85"/>
-    <path d="M342 228 C510 224 726 220 928 219" fill="none" stroke="var(--c2)" stroke-width=".9" opacity=".35"/>
-    <path d="M842 222 L834 208 M862 222 L854 208 M882 222 L874 208 M902 222 L894 208" stroke="#0c0f13" stroke-width="2" opacity=".9"/>
-    <path d="M758 224 L750 210 M770 224 L762 210 M782 224 L774 210" stroke="#0c0f13" stroke-width="2" opacity=".8"/>
-    <path d="M794 223 L784 211 M808 222 L798 210" stroke="#0c0f13" stroke-width="1.6" opacity=".8"/>
-    <path d="M928 221 L920 209 M940 220 L932 208" stroke="#0c0f13" stroke-width="1.8" opacity=".85"/>
+    <path d="M342 228 C510 224 726 220 928 219" fill="none" stroke="var(--c2)" stroke-width=".8" opacity=".3"/>
+    <g stroke="#0c0f13" stroke-width="1.8" opacity=".85" stroke-linecap="round">
+      <path d="M842 222 L834 208"/><path d="M862 222 L854 208"/><path d="M882 222 L874 208"/><path d="M902 222 L894 208"/>
+      <path d="M758 224 L750 210"/><path d="M770 224 L762 210"/><path d="M782 224 L774 210"/>
+      <path d="M794 223 L784 211"/><path d="M808 222 L798 210"/>
+      <path d="M928 221 L920 209"/><path d="M940 220 L932 208"/>
+    </g>
+    <path d="M376 229 C520 226 760 223 930 221" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".1"/>
 
-    <!-- подвеска -->
-    <g fill="none" stroke="#080a0d" stroke-width="6" stroke-linecap="round">
+    <!-- подвеска: тонкие аэродинамические рычаги -->
+    <g fill="none" stroke="#07090d" stroke-width="5" stroke-linecap="round">
       <path d="M330 189 L214 177"/>
       <path d="M344 213 L216 184"/>
       <path d="M330 201 L218 180"/>
@@ -1038,165 +1176,268 @@ function carSVG(team, opts = {}) {
       <path d="M766 207 L861 182"/>
       <path d="M748 195 L859 179"/>
     </g>
-    <g fill="none" stroke="#5a636f" stroke-width="1.2" opacity=".3" stroke-linecap="round">
+    <g fill="none" stroke="#77828f" stroke-width=".9" opacity=".26" stroke-linecap="round">
       <path d="M330 187 L216 175"/>
       <path d="M344 211 L217 182"/>
       <path d="M744 180 L860 174"/>
       <path d="M766 205 L859 180"/>
     </g>
-    <g fill="none" stroke="#0c0f14" stroke-width="3.2" stroke-linecap="round">
+    <g fill="none" stroke="#0c1016" stroke-width="2.6" stroke-linecap="round">
       <path d="M352 206 L228 192"/>
       <path d="M752 204 L844 190"/>
     </g>
+    <path d="M352 205 L228 191" fill="none" stroke="#6d7884" stroke-width=".7" opacity=".22"/>
 
     <!-- коробка передач и задняя структура -->
     <path d="M300 178 C286 182 274 188 266 196 L274 208 C286 202 298 199 310 201 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".8"/>
     <path d="M300 179 C288 183 277 189 269 197" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
 
-    <!-- кузов -->
-    <path d="${body}" fill="url(#${uid}-body)" stroke="rgba(255,255,255,.14)" stroke-width="1.3"/>
+    <!-- кузов: краска с мягкими переходами и отражениями -->
+    <path d="${body}" fill="url(#${uid}-body)"/>
     <g clip-path="url(#${uid}-clip)">
       ${liveryMarkup(team)}
-      <rect x="300" y="70" width="720" height="170" fill="url(#${uid}-side)"/>
-      <path d="M744 166 C790 172 850 181 910 190 L1004 204" fill="none" stroke="#ffffff" stroke-width="5" opacity=".08" stroke-linecap="round"/>
-      <path d="M340 196 C420 190 520 184 610 180" fill="none" stroke="#ffffff" stroke-width="10" opacity=".05" stroke-linecap="round"/>
-      <g fill="none" stroke="#000000" stroke-width="1.2" opacity=".2">
+      <path d="${body}" fill="url(#${uid}-env)"/>
+      <rect x="286" y="58" width="760" height="192" fill="url(#${uid}-side)" opacity=".92"/>
+
+      <!-- отражения неба и горизона -->
+      <ellipse cx="468" cy="116" rx="152" ry="16" fill="url(#${uid}-gloss)" opacity=".24" transform="rotate(-20 468 116)"/>
+      <ellipse cx="664" cy="133" rx="118" ry="10" fill="url(#${uid}-gloss)" opacity=".16" transform="rotate(-12 664 133)"/>
+      <ellipse cx="902" cy="195" rx="122" ry="5.5" fill="url(#${uid}-gloss)" opacity=".12" transform="rotate(-6 902 195)"/>
+
+      <!-- блик по верхней кромке -->
+      <path d="M318 181 C356 158 400 126 454 111 C470 106 494 92 514 86 C536 79 558 82 570 94" fill="none" stroke="#ffffff" stroke-width="4.4" opacity=".12" stroke-linecap="round" filter="url(#${uid}-soft)"/>
+      <path d="M322 183 C358 161 402 130 456 115 C472 110 496 96 516 90 C536 84 554 86 566 96" fill="none" stroke="#ffffff" stroke-width="1.3" opacity=".26" stroke-linecap="round"/>
+      <path d="M576 98 C582 108 585 117 585 126 C610 119 646 121 676 131" fill="none" stroke="#ffffff" stroke-width="2.4" opacity=".1" stroke-linecap="round" filter="url(#${uid}-soft)"/>
+      <path d="M744 162 C818 176 896 191 986 205" fill="none" stroke="#ffffff" stroke-width="2.2" opacity=".16" stroke-linecap="round" filter="url(#${uid}-soft)"/>
+      <path d="M690 133 C770 149 856 167 946 185 L1000 197" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".1" stroke-linecap="round"/>
+
+      <!-- панельные швы: тёмная линия + тонкий блик -->
+      <g fill="none" stroke="#000000" stroke-width="1" opacity=".22">
         <path d="M716 168 C722 182 724 196 722 210"/>
         <path d="M596 128 C590 154 580 184 570 214"/>
         <path d="M470 210 C500 214 540 215 580 214"/>
+        <path d="M648 134 C640 162 628 192 616 222"/>
+        <path d="M540 90 C520 122 486 164 442 198"/>
+        <path d="M676 132 C682 152 684 172 680 190"/>
       </g>
-      <g fill="rgba(255,255,255,.18)">
-        <circle cx="722" cy="176" r="1"/><circle cx="723" cy="188" r="1"/><circle cx="722" cy="200" r="1"/>
-        <circle cx="596" cy="138" r="1"/><circle cx="590" cy="158" r="1"/><circle cx="584" cy="178" r="1"/>
+      <g fill="none" stroke="#ffffff" stroke-width=".7" opacity=".1">
+        <path d="M717 168 C723 182 725 196 723 210"/>
+        <path d="M597 128 C591 154 581 184 571 214"/>
+        <path d="M471 210 C501 214 541 215 581 214"/>
+        <path d="M541 90 C521 122 487 164 443 198"/>
       </g>
-      <g fill="none" stroke="#000000" stroke-width="1" opacity=".18">
+
+      <!-- мелкие заклёпки и лючки -->
+      <g fill="rgba(255,255,255,.12)">
+        <circle cx="722" cy="176" r=".9"/><circle cx="723" cy="188" r=".9"/><circle cx="722" cy="200" r=".9"/>
+        <circle cx="596" cy="138" r=".9"/><circle cx="590" cy="158" r=".9"/><circle cx="584" cy="178" r=".9"/>
+      </g>
+      <g fill="rgba(0,0,0,.35)">
+        <circle cx="722.6" cy="177" r=".55"/><circle cx="590.6" cy="159" r=".55"/>
+      </g>
+      <g fill="none" stroke="#000000" stroke-width="1" opacity=".16">
         <path d="M566 98 C560 128 548 170 536 208"/>
         <path d="M610 116 C604 146 594 182 584 216"/>
         <path d="M690 132 C684 158 674 188 664 216"/>
         <path d="M744 166 C760 172 776 178 792 184"/>
         <path d="M818 172 C830 176 842 180 854 184"/>
       </g>
-      <g fill="#ffffff" opacity=".24">
-        <circle cx="566" cy="112" r=".9"/><circle cx="562" cy="130" r=".9"/>
-        <circle cx="556" cy="150" r=".9"/><circle cx="550" cy="170" r=".9"/>
-        <circle cx="690" cy="142" r=".9"/><circle cx="684" cy="162" r=".9"/>
-      </g>
-      <ellipse cx="494" cy="102" rx="150" ry="18" fill="url(#${uid}-gloss)" opacity=".55" transform="rotate(-16 494 102)"/>
-      <path d="M314 182 C352 158 398 126 452 111 C468 106 492 92 512 86" fill="none" stroke="#ffffff" stroke-width="3.4" opacity=".18" stroke-linecap="round"/>
-      <path d="M680 134 C760 150 850 170 940 188" fill="none" stroke="#ffffff" stroke-width="2.6" opacity=".12" stroke-linecap="round"/>
-      <path d="M316 181 C354 158 398 126 452 111 C468 106 492 92 512 86 C534 79 556 83 568 95" fill="none" stroke="#ffffff" stroke-width="2.2" opacity=".26" stroke-linecap="round"/>
-      <path d="M674 131 C762 149 862 171 960 191 L1003 201" fill="none" stroke="#ffffff" stroke-width="2" opacity=".22" stroke-linecap="round"/>
-      <path d="M700 149 C790 165 876 181 960 196" fill="none" stroke="var(--c2)" stroke-width="2.4" opacity=".8"/>
-      <path d="M370 162 C412 138 454 118 492 103" fill="none" stroke="var(--c2)" stroke-width="2" opacity=".6"/>
-      <path d="M356 166 l5 10 M372 159 l5 10 M388 152 l5 10 M404 145 l5 10 M420 138 l5 10" stroke="#07090c" stroke-width="1.8" opacity=".55"/>
-      <path d="M566 120 C560 160 548 198 536 222" stroke="#000000" stroke-width="1" opacity=".18"/>
-      <path d="M540 86 C520 118 486 162 440 196" stroke="#000000" stroke-width="1" opacity=".14"/>
+
+      <!-- отсвет снизу, от пола -->
+      <ellipse cx="620" cy="228" rx="290" ry="14" fill="var(--c1)" opacity=".1" filter="url(#${uid}-soft2)"/>
+
+      <!-- очень мелкое зерно, чтобы не было «векторной» гладкости -->
+      <rect x="286" y="58" width="760" height="192" filter="url(#${uid}-grain)" opacity=".05" style="mix-blend-mode:overlay"/>
     </g>
+    <path d="${body}" fill="none" stroke="#000000" stroke-width="1" opacity=".45"/>
 
     <!-- боковой понтон -->
-    <path d="${pod}" fill="url(#${uid}-body)" stroke="rgba(255,255,255,.13)" stroke-width="1.2"/>
+    <path d="${pod}" fill="url(#${uid}-body)"/>
     <g clip-path="url(#${uid}-podclip)">
       ${liveryMarkup(team)}
-      <path d="M332 184 C430 166 560 156 662 160" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".22"/>
-      <path d="M340 214 C450 221 570 219 666 208" fill="none" stroke="#000000" stroke-width="8" opacity=".28"/>
-      <path d="M420 198 C500 203 590 201 660 192" fill="none" stroke="#000000" stroke-width="1" opacity=".15"/>
-      <g stroke="#05070a" stroke-width="1.4" opacity=".48" stroke-linecap="round">
+      <path d="${pod}" fill="url(#${uid}-env)" opacity=".8"/>
+      <path d="M334 186 C430 168 560 158 660 162" fill="none" stroke="#ffffff" stroke-width="2.2" opacity=".24" filter="url(#${uid}-soft)"/>
+      <path d="M336 188 C432 171 560 161 660 165" fill="none" stroke="#ffffff" stroke-width=".9" opacity=".32"/>
+      <path d="M340 214 C450 221 570 219 666 208" fill="none" stroke="#000000" stroke-width="8" opacity=".26"/>
+      <path d="M420 198 C500 203 590 201 660 192" fill="none" stroke="#000000" stroke-width="1" opacity=".14"/>
+      <path d="M420 198 C500 203 590 201 660 192" fill="none" stroke="#ffffff" stroke-width=".6" opacity=".07"/>
+      <g stroke="#05070a" stroke-width="1.3" opacity=".42" stroke-linecap="round">
         <path d="M648 171 L642 190"/><path d="M658 173 L652 192"/><path d="M668 176 L662 194"/>
       </g>
-      <path d="M340 192 C430 176 550 166 660 168" fill="none" stroke="url(#${uid}-gloss)" stroke-width="5" opacity=".55"/>
+      <path d="M340 192 C430 176 550 166 660 168" fill="none" stroke="url(#${uid}-gloss)" stroke-width="5" opacity=".28"/>
+      <ellipse cx="500" cy="222" rx="150" ry="8" fill="var(--c1)" opacity=".12" filter="url(#${uid}-soft2)"/>
+      <rect x="328" y="156" width="400" height="76" filter="url(#${uid}-grain)" opacity=".05" style="mix-blend-mode:overlay"/>
     </g>
-    <path d="${inlet}" fill="#080a0d" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
-    <path d="M676 165 C700 165 717 173 723 183" fill="none" stroke="var(--c2)" stroke-width="2" opacity=".8"/>
-    <text x="512" y="207" class="car-num" fill="var(--ink)" text-anchor="middle">${num}</text>
+    <path d="${pod}" fill="none" stroke="#000000" stroke-width=".8" opacity=".4"/>
+
+    <!-- воздухозаборник понтона: глубина и кромка -->
+    <path d="${inlet}" fill="url(#${uid}-inlet)" stroke="rgba(255,255,255,.14)" stroke-width=".9"/>
+    <path d="M678 167 C699 167 715 174 721 183" fill="none" stroke="#ffffff" stroke-width="1" opacity=".2"/>
+    <path d="M684 178 C692 184 702 188 712 189" fill="none" stroke="#000000" stroke-width="2" opacity=".6"/>
+    <path d="M676 165 C700 165 717 173 723 183" fill="none" stroke="var(--c2)" stroke-width="1.8" opacity=".7"/>
+
+    <!-- мелкие воздуховоды на понтоне и заклёпки по кромке пола -->
+    <g stroke="#05070a" stroke-width="1.3" opacity=".45" stroke-linecap="round">
+      <path d="M698 176 L692 193"/><path d="M706 179 L700 195"/><path d="M714 182 L708 197"/>
+    </g>
+    <g stroke="rgba(255,255,255,.16)" stroke-width=".6" stroke-linecap="round">
+      <path d="M699 176 L693 192"/><path d="M707 179 L701 195"/>
+    </g>
+    <g fill="rgba(255,255,255,.13)">
+      <circle cx="392" cy="229" r=".8"/><circle cx="452" cy="228" r=".8"/><circle cx="512" cy="228" r=".8"/>
+      <circle cx="572" cy="227" r=".8"/><circle cx="632" cy="226" r=".8"/><circle cx="692" cy="226" r=".8"/>
+      <circle cx="752" cy="225" r=".8"/><circle cx="812" cy="224" r=".8"/><circle cx="872" cy="223" r=".8"/>
+    </g>
+
+    <!-- лючок заправочной горловины и быстросъёмные крепления -->
+    <circle cx="690" cy="157" r="5.2" fill="none" stroke="#000000" stroke-width="1" opacity=".3"/>
+    <circle cx="690" cy="157" r="5.2" fill="none" stroke="rgba(255,255,255,.12)" stroke-width=".5"/>
+    <path d="M686 154.4 A 5.2 5.2 0 0 1 694 154.4" fill="none" stroke="rgba(255,255,255,.14)" stroke-width=".8"/>
+    <circle cx="690" cy="157" r="1.4" fill="#05070a" opacity=".5"/>
+    <circle cx="602" cy="152" r="1.1" fill="none" stroke="#000000" stroke-width=".7" opacity=".35"/>
+    <circle cx="610" cy="170" r="1.1" fill="none" stroke="#000000" stroke-width=".7" opacity=".35"/>
+    <circle cx="618" cy="188" r="1.1" fill="none" stroke="#000000" stroke-width=".7" opacity=".3"/>
+
+    <!-- технологический люк на носу -->
+    <path d="M884 194 C902 191 922 189 940 190 L941 205 C922 204 903 206 886 209 Z"
+      fill="none" stroke="#000000" stroke-width=".9" opacity=".22"/>
+    <path d="M884 193.2 C902 190.2 922 188.2 940 189.2" fill="none" stroke="rgba(255,255,255,.1)" stroke-width=".5"/>
+
+    <text x="520" y="207" class="car-num" fill="${numShadow}" opacity=".55" text-anchor="middle">${num}</text>
+    <text x="519.4" y="205.6" class="car-num" fill="${ink}" text-anchor="middle">${num}</text>
 
     <!-- поворотные лопатки перед понтоном -->
     <g fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".7">
       <path d="M744 176 C756 186 764 199 766 214 L758 215 C756 200 750 188 738 179 Z"/>
       <path d="M760 172 C772 183 780 197 782 214 L774 215 C772 199 766 187 754 177 Z"/>
+      <path d="M776 169 C788 180 796 194 798 212 L791 213 C789 197 783 185 771 173 Z"/>
     </g>
-    <path d="M760 172 C772 183 780 197 782 214" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".35"/>
+    <path d="M760 172 C772 183 780 197 782 214" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".3"/>
+    <path d="M744 176 C756 186 764 199 766 214" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".14"/>
 
     <!-- кокпит, гонщик и halo -->
-    <path d="M570 126 C596 116 636 117 672 128 L666 140 C632 130 600 130 578 136 Z" fill="#05070a"/>
-    <path d="M584 133 C602 127 626 127 648 133 L644 141 C624 136 604 136 590 141 Z" fill="#0c1015" stroke="rgba(255,255,255,.08)" stroke-width=".7"/>
-    <path d="M588 122 C600 116 620 115 636 119 L634 128 C618 124 602 125 591 131 Z" fill="#0a0d11"/>
-    <circle cx="628" cy="112" r="16" fill="var(--c2)"/>
-    <path d="M613 105 C619 99 633 98 641 103 L643 111 C634 105 621 105 614 111 Z" fill="var(--c1)" opacity=".9"/>
-    <path d="M610 112 C617 105 638 104 646 111 L645 119 C632 115 618 115 611 118 Z" fill="#080a0e"/>
-    <path d="M612 111 C620 106 634 105 643 109" fill="none" stroke="#ffffff" stroke-width="1.4" opacity=".35"/>
-    <path d="M615 117 C625 114 636 114 645 117" fill="none" stroke="#ffffff" stroke-width=".8" opacity=".12"/>
-    <ellipse cx="620" cy="104" rx="4.6" ry="2.2" fill="#ffffff" opacity=".3" transform="rotate(-20 620 104)"/>
-    <circle cx="640" cy="124" r="1.4" fill="#0a0c10" opacity=".6"/>
-    <path d="M568 130 C580 98 632 88 678 102 C692 107 702 117 708 129" fill="none" stroke="#05070a" stroke-width="8" stroke-linecap="round"/>
-    <path d="M568 130 C580 98 632 88 678 102 C692 107 702 117 708 129" fill="none" stroke="var(--c2)" stroke-width="1.2" opacity=".28" stroke-linecap="round"/>
-    <path d="M570 128 C582 99 632 90 676 103" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".16" stroke-linecap="round"/>
-    <path d="M646 96 L650 122" stroke="#05070a" stroke-width="6.5" stroke-linecap="round"/>
-    <path d="M647 98 L649 118" stroke="rgba(255,255,255,.22)" stroke-width="1"/>
+    <path d="M570 126 C596 116 636 117 672 128 L666 140 C632 130 600 130 578 136 Z" fill="#04060a"/>
+    <path d="M584 133 C602 127 626 127 648 133 L644 141 C624 136 604 136 590 141 Z" fill="#0b0f14" stroke="rgba(255,255,255,.07)" stroke-width=".7"/>
+    <path d="M588 122 C600 116 620 115 636 119 L634 128 C618 124 602 125 591 131 Z" fill="#090c10"/>
+    <path d="M578 136 C598 131 626 131 648 136" fill="none" stroke="${mixHex(c1, "#ffffff", .2)}" stroke-width="1.6" opacity=".5"/>
+
+    <!-- пустой кокпит: подголовник, сиденье и руль -->
+    <path d="M588 124 C606 118 630 118 650 124 L648 139 C628 133 606 133 588 139 Z" fill="#05070a"/>
+    <path d="M592 126 C608 121 630 121 646 126 L645 134 C628 129 608 129 592 134 Z" fill="#0a0d12" opacity=".9"/>
+    <path d="M646 121 C655 115 668 115 676 120 L674 137 C666 132 654 132 646 137 Z" fill="#12161b" stroke="rgba(255,255,255,.06)" stroke-width=".7"/>
+    <path d="M648 122 C656 117 666 117 673 121" fill="none" stroke="rgba(255,255,255,.12)" stroke-width=".8"/>
+    <path d="M650 129 C658 126 668 126 672 129" fill="none" stroke="#000000" stroke-width="1" opacity=".4"/>
+    <path d="M594 129 C598 125.5 604 125.5 608 129" fill="none" stroke="#0b0e13" stroke-width="3" stroke-linecap="round"/>
+    <path d="M595 128.6 C599 125.6 604 125.6 607 128.6" fill="none" stroke="rgba(255,255,255,.1)" stroke-width=".7"/>
+    <circle cx="601" cy="130" r="2.4" fill="#080b0f"/>
+    <path d="M589 138 C604 133 630 133 646 138" fill="none" stroke="${mixHex(c1, "#ffffff", .2)}" stroke-width="1.4" opacity=".46"/>
+    <path d="M648 138 C660 134 670 134 676 137" fill="none" stroke="rgba(255,255,255,.14)" stroke-width=".8"/>
+
+    <!-- halo: объёмная труба -->
+    <path d="M568 130 C580 98 632 88 678 102 C692 107 702 117 708 129" fill="none" stroke="#04060a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M568 130 C580 98 632 88 678 102 C692 107 702 117 708 129" fill="none" stroke="url(#${uid}-halo)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M570 128 C582 99 632 90 676 103" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".17" stroke-linecap="round"/>
+    <path d="M568 130 C580 98 632 88 678 102" fill="none" stroke="var(--c2)" stroke-width=".9" opacity=".2" stroke-linecap="round"/>
+    <path d="M646 96 L650 122" stroke="#04060a" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M647 98 L649 118" stroke="url(#${uid}-halo)" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M647 98 L648 114" stroke="rgba(255,255,255,.22)" stroke-width=".9"/>
+
+    <!-- зеркала -->
     <path d="M696 139 L688 142" stroke="#0b0e12" stroke-width="2.4"/>
-    <path d="M700 136 C706 133 715 133 721 136 L719 143 C712 140 705 140 700 142 Z" fill="#0b0e12" stroke="var(--c1)" stroke-width=".9"/>
-    <path d="M703 137 C708 135 714 135 718 137" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".6"/>
+    <path d="M700 136 C706 133 715 133 721 136 L719 143 C712 140 705 140 700 142 Z" fill="url(#${uid}-mirror)" stroke="${c1}" stroke-width=".9"/>
+    <path d="M702 137 C707 135.5 713 135.5 718 137" fill="none" stroke="#ffffff" stroke-width=".7" opacity=".4"/>
 
     <!-- воздухозаборник, T-камера, антенна -->
-    <ellipse cx="516" cy="90" rx="17" ry="7.5" fill="#05070a" transform="rotate(-14 516 90)"/>
+    <ellipse cx="516" cy="90" rx="17" ry="7.5" fill="#04060a" transform="rotate(-14 516 90)"/>
     <ellipse cx="517.5" cy="90" rx="11.5" ry="4.2" fill="#000000" transform="rotate(-14 517 90)"/>
-    <path d="M502 88 C509 83 520 83 529 86" fill="none" stroke="var(--c2)" stroke-width="1.5" opacity=".7"/>
-    <path d="M505 86 C511 83 519 83 526 85" fill="none" stroke="#ffffff" stroke-width=".8" opacity=".3"/>
-    <path d="M509 86 L509 94" stroke="#0a0c10" stroke-width="1"/>
-    <path d="M529 84 C548 86 574 94 600 104" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1.2"/>
-    <g stroke="#05070a" stroke-width="1.3" opacity=".45" stroke-linecap="round">
+    <path d="M502 88 C509 83 520 83 529 86" fill="none" stroke="var(--c2)" stroke-width="1.4" opacity=".65"/>
+    <path d="M505 86 C511 83 519 83 526 85" fill="none" stroke="#ffffff" stroke-width=".8" opacity=".28"/>
+    <path d="M529 84 C548 86 574 94 600 104" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="1.2"/>
+    <g stroke="#05070a" stroke-width="1.2" opacity=".4" stroke-linecap="round">
       <path d="M454 108 L446 120"/><path d="M466 111 L458 123"/><path d="M478 114 L470 126"/>
     </g>
     <path d="M524 78 L524 70" stroke="#0a0c10" stroke-width="2"/>
     <path d="M512 68 L536 68" stroke="#0b0e12" stroke-width="3" stroke-linecap="round"/>
     <rect x="508" y="64" width="9" height="6" rx="2" fill="#0a0d12" stroke="#39414c" stroke-width=".6"/>
     <rect x="531" y="64" width="9" height="6" rx="2" fill="#0a0d12" stroke="#39414c" stroke-width=".6"/>
+    <path d="M511 65.5 L514 65.5" stroke="#ffffff" stroke-width=".5" opacity=".35"/>
     <path d="M500 82 L486 69" stroke="#0b0e12" stroke-width="1.3"/>
     <circle cx="486" cy="69" r="1.2" fill="#0a0c10"/>
 
     <!-- датчики и камеры на носу -->
-    <path d="M924 190 L922 184 M936 190 L938 184" stroke="#0a0c10" stroke-width="1.6"/>
+    <path d="M924 190 L922 184 M936 190 L938 184" stroke="#0a0c10" stroke-width="1.5"/>
     <path d="M919 183 C925 181 934 181 941 183 L940 189 C934 187 927 187 920 189 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".6"/>
-    <circle cx="930" cy="185" r="1.3" fill="var(--c2)" opacity=".85"/>
+    <circle cx="930" cy="185" r="1.2" fill="var(--c2)" opacity=".8"/>
     <path d="M858 172 L857 167 M866 172 L867 167" stroke="#0a0c10" stroke-width="1.4"/>
     <path d="M854 166 C858 165 864 165 868 166 L867 171 C863 170 859 170 855 171 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".6"/>
-    <circle cx="861" cy="168" r="1.1" fill="var(--c2)" opacity=".8"/>
+    <circle cx="861" cy="168" r="1" fill="var(--c2)" opacity=".75"/>
 
     <!-- переднее антикрыло: четыре элемента и торцевая пластина -->
     <g class="car-front-wing">
       <path d="M944 205 L938 218 M978 207 L972 219" stroke="#0b0e12" stroke-width="4" stroke-linecap="round"/>
       <path d="M898 233 C956 227 1020 225 1072 227 L1074 232 C1020 230 958 232 900 238 Z" fill="url(#${uid}-floor)" stroke="#05070a" stroke-width=".8"/>
       <path d="M900 226 C958 220 1022 218 1074 220 L1076 226 C1022 224 960 226 902 232 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".8"/>
-      <path d="M900 226 C958 220 1022 218 1074 220 L1076 226 C1022 224 960 226 902 232 Z" fill="url(#${uid}-weave)" opacity=".55"/>
-      <path d="M902 226 C960 220 1022 218 1074 220" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1"/>
-      <path d="M908 216 C962 211 1020 209 1070 211 L1072 217 C1020 215 964 217 910 222 Z" fill="url(#${uid}-body)" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
-      <path d="M908 216 C962 211 1020 209 1070 211" fill="none" stroke="#ffffff" stroke-width="1.2" opacity=".32"/>
+      <path d="M900 226 C958 220 1022 218 1074 220 L1076 226 C1022 224 960 226 902 232 Z" fill="url(#${uid}-weave)" opacity=".5"/>
+      <path d="M902 226 C960 220 1022 218 1074 220" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+      <path d="M908 216 C962 211 1020 209 1070 211 L1072 217 C1020 215 964 217 910 222 Z" fill="url(#${uid}-body)" stroke="url(#${uid}-edge)" stroke-width=".9"/>
+      <path d="M908 216 C962 211 1020 209 1070 211" fill="none" stroke="#ffffff" stroke-width="1.2" opacity=".34"/>
       <path d="M916 208 C966 204 1018 202 1062 205 L1064 210 C1018 207 968 209 918 213 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".7"/>
-      <path d="M916 208 C966 204 1018 202 1062 205" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".5"/>
+      <path d="M916 208 C966 204 1018 202 1062 205" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".45"/>
       <g fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".6">
         <path d="M930 212 L932 227 L936 227 L934 211 Z"/>
         <path d="M954 210 L956 226 L960 226 L958 209 Z"/>
         <path d="M978 209 L980 225 L984 225 L982 208 Z"/>
       </g>
-      <path d="M1048 203 C1064 200 1077 203 1080 211 L1082 229 C1082 235 1078 238 1072 238 L1056 238 C1051 238 1048 235 1048 230 Z" fill="url(#${uid}-body)" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
-      <path d="M1051 206 C1064 203 1075 205 1079 211" fill="none" stroke="var(--c2)" stroke-width="1.4" opacity=".8"/>
+      <path d="M1048 203 C1064 200 1077 203 1080 211 L1082 229 C1082 235 1078 238 1072 238 L1056 238 C1051 238 1048 235 1048 230 Z" fill="url(#${uid}-body)" stroke="url(#${uid}-edge)" stroke-width="1"/>
+      <path d="M1051 206 C1064 203 1075 205 1079 211" fill="none" stroke="var(--c2)" stroke-width="1.4" opacity=".7"/>
       <rect x="1055" y="210" width="16" height="20" rx="3" fill="#0b0e12" opacity=".5"/>
-      <g stroke="#0b0e12" stroke-width="1" opacity=".7">
+      <g stroke="#0b0e12" stroke-width="1" opacity=".65">
         <path d="M1058 211 L1058 229"/><path d="M1063 211 L1063 229"/><path d="M1068 211 L1068 229"/>
       </g>
-      <text x="1059" y="221" transform="rotate(-90 1059 221)" class="car-year" fill="var(--ink)" text-anchor="middle" opacity=".75">2026</text>
       <path d="M1080 230 L1086 231 L1086 236 L1074 238 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".6"/>
       <path d="M788 216 C800 209 816 208 828 214 L824 220 C812 215 800 216 792 221 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".7"/>
-      <path d="M794 214 C804 210 816 210 824 214" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".55"/>
+      <path d="M794 214 C804 210 816 210 824 214" fill="none" stroke="var(--c2)" stroke-width="1" opacity=".5"/>
+      <path d="M900 233 C958 227 1020 225 1072 227" fill="none" stroke="#000000" stroke-width="1.4" opacity=".6"/>
     </g>
 
+    <!-- жабры на понтоне, рёбра диффузора и воздуховод тормозов -->
+    <g stroke="#05070a" stroke-linecap="round" fill="none">
+      <path d="M610 169 L606 178" stroke-width="1.1" opacity=".4"/>
+      <path d="M623 167 L619 176" stroke-width="1.1" opacity=".4"/>
+      <path d="M636 165 L632 174" stroke-width="1.1" opacity=".38"/>
+      <path d="M649 163 L645 172" stroke-width="1.1" opacity=".36"/>
+      <path d="M272 214 L276 231" stroke-width=".9" opacity=".35"/>
+      <path d="M284 213 L288 231" stroke-width=".9" opacity=".35"/>
+      <path d="M296 212 L300 231" stroke-width=".9" opacity=".35"/>
+      <path d="M908 222 C960 216 1019 214 1070 216" stroke-width=".8" opacity=".28"/>
+      <path d="M914 212.5 C964 208 1020 206 1064 208" stroke-width=".7" opacity=".22"/>
+      <path d="M892 189.8 C908 187.2 924 186.2 936 187.2" stroke-width="1.6" opacity=".5"/>
+    </g>
+    <g stroke="rgba(255,255,255,.09)" stroke-width=".5" stroke-linecap="round" fill="none">
+      <path d="M611 170.4 L607 177"/>
+      <path d="M624 168.4 L620 175"/>
+      <path d="M637 166.4 L633 173"/>
+      <path d="M915 208.5 C964 204.4 1019 202.6 1062 204.4"/>
+    </g>
+    <path d="M272 186 C281 180 291 180 299 185 L299 199 C291 195 281 196 273 201 Z" fill="url(#${uid}-carbon)" stroke="#05070a" stroke-width=".7"/>
+    <path d="M275 188 C282 183.6 290 183.6 296 187" fill="none" stroke="rgba(255,255,255,.1)" stroke-width=".6"/>
+    <path d="M277 193 L294 193 M277 197 L294 197" stroke="#000000" stroke-width="1" opacity=".45"/>
+
+    <!-- торцевые плашки и регулировки переднего крыла -->
+    <g stroke="#05070a" stroke-width="1" opacity=".5">
+      <path d="M1060 211 L1060 229"/><path d="M1065 211 L1065 229"/><path d="M1070 211 L1070 229"/>
+    </g>
+    <circle cx="1077" cy="215" r="1.6" fill="none" stroke="#05070a" stroke-width=".7" opacity=".5"/>
+    <path d="M1060 210.4 L1070 210.2" stroke="rgba(255,255,255,.12)" stroke-width=".5"/>
+
     <!-- выхлоп и дождевой фонарь -->
-    <path d="M300 182 C296 183 293 185 292 188" fill="none" stroke="#2a2f36" stroke-width="3" opacity=".5"/>
+    <path d="M300 182 C296 183 293 185 292 188" fill="none" stroke="#2a2f36" stroke-width="3" opacity=".45"/>
     <circle cx="298" cy="186" r="5.4" fill="#0a0d11" stroke="#3a424d" stroke-width="1"/>
     <circle cx="298" cy="186" r="3.4" fill="#020304"/>
     <circle cx="298" cy="186" r="1.4" fill="#1a1d22"/>
-    <ellipse cx="289.5" cy="201" rx="14" ry="9" fill="#ff2d2d" opacity=".13"/>
+    <ellipse cx="289.5" cy="201" rx="14" ry="9" fill="#ff2d2d" opacity=".12"/>
     <rect x="286" y="196" width="7" height="10" rx="2.5" fill="#ff3b3b" opacity=".95"/>
-    <rect x="288.4" y="198" width="2.2" height="6" rx="1" fill="#ffd6d6" opacity=".8"/>
+    <rect x="288.4" y="198" width="2.2" height="6" rx="1" fill="#ffd6d6" opacity=".75"/>
 
     <!-- колёса -->
     ${wheelSVG(210, 178, uid)}
@@ -1235,21 +1476,31 @@ function driverCard(d, t) {
   </article>`;
 }
 
+/* Склонение слова «очко» для подписей: 1 очко, 2 очка, 5 очков. */
+function pointsWord(n) {
+  const d = n % 10, h = n % 100;
+  if (d === 1 && h !== 11) return "очко";
+  if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return "очка";
+  return "очков";
+}
+
 function teamSlide(t) {
+  const photo = TEAM_PHOTOS[t.id];
   return `
-  <section class="slide team-slide" id="${t.id}" data-label="${t.name} · ${t.pos} место"
+  <section class="slide team-slide${photo ? " has-photo" : ""}" id="${t.id}" data-label="${t.name} · ${t.pos} место"
     style="--c1:${t.colors.c1};--c2:${t.colors.c2};--c3:${t.colors.c3};--ink:${t.colors.ink};--glow:${t.colors.glow}">
+    ${photo ? `<div class="team-photo" aria-hidden="true"><img src="${photo}" alt="" loading="lazy" decoding="async"></div>` : ""}
     <div class="slide-inner">
       <div class="team-top">
         <div class="team-id">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>${t.pos} место · ${t.points} очков</p>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>${t.pos} место · ${t.points} ${pointsWord(t.points)}</p>
           <h1 class="team-name">${t.name}</h1>
           <p class="team-full">${t.full}</p>
           <p class="team-blurb">${t.blurb}</p>
         </div>
         <aside class="team-badge" aria-label="Результат команды">
           <span class="badge-pos">P${t.pos}</span>
-          <span class="badge-points"><b>${t.points}</b><small>очков</small></span>
+          <span class="badge-points"><b>${t.points}</b><small>${pointsWord(t.points)}</small></span>
           <span class="badge-title">${t.titlesShort}</span>
         </aside>
       </div>
@@ -1257,13 +1508,14 @@ function teamSlide(t) {
       <div class="team-mid">
         <div class="watermark" aria-hidden="true">${t.code}</div>
         <div class="car-stage">
+          ${photo ? "" : `
           <div class="spotlights" aria-hidden="true">
             <i class="spot-beam spot-beam--left"></i>
             <i class="spot-beam spot-beam--right"></i>
             <i class="spot-flash"></i>
           </div>
           <div class="car-wrap">${carSVG(t)}</div>
-          <div class="stage-ground" aria-hidden="true"></div>
+          <div class="stage-ground" aria-hidden="true"></div>`}
         </div>
       </div>
 
@@ -1277,6 +1529,7 @@ function teamSlide(t) {
         <div class="drivers">${t.drivers.map(d => driverCard(d, t)).join("")}</div>
       </div>
     </div>
+    ${photo ? `<p class="photo-credit">${PHOTO_CREDIT}</p>` : ""}
   </section>`;
 }
 
@@ -1300,16 +1553,10 @@ function introSlide() {
         </button>
       </div>
       <div class="intro-visual">
-        <div class="car-stage intro-stage">
-          <div class="spotlights" aria-hidden="true">
-            <i class="spot-beam spot-beam--left"></i>
-            <i class="spot-beam spot-beam--right"></i>
-            <i class="spot-flash"></i>
-          </div>
-          <div class="car-wrap">${carSVG({ name: "F1 2026", code: "F1", drivers: [{ n: 1 }] }, { number: 1 })}</div>
-          <div class="stage-ground" aria-hidden="true"></div>
+        <div class="car-stage intro-stage intro-stage--photo">
+          <img class="intro-photo" src="img/intro.jpg" alt="Болид Mercedes W17 на Гран-при Китая 2026" decoding="async">
         </div>
-        <p class="intro-hint">Листайте колесом, свайпом или стрелками — болид зажжётся светом.</p>
+        <p class="intro-hint">Листайте колесом, свайпом или стрелками · ${PHOTO_CREDIT}</p>
       </div>
     </div>
   </section>`;
@@ -1430,7 +1677,7 @@ function calendarSlide() {
 }
 
 function standingsSlide() {
-  const max = 666;
+  const max = 736;
   const teamById = Object.fromEntries(TEAMS.map(t => [t.id, t]));
   const teamsSorted = [...TEAMS].sort((a, b) => b.points - a.points);
   return `
@@ -1438,9 +1685,9 @@ function standingsSlide() {
     style="--c1:#f4c542;--c2:#ffe9a3;--c3:#161003;--ink:#ffffff;--glow:244, 197, 66">
     <div class="slide-inner">
       <div class="rules-head">
-        <p class="eyebrow"><span class="eyebrow-dot"></span>После 22 из 23 этапов</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Сезон завершён · 23 из 23 этапов</p>
         <h1 class="section-title">Итоги сезона</h1>
-        <p class="section-sub">Антонелли выиграл в Катаре и взял 10-ю победу сезона. Mercedes оформила дубль, Ferrari закрепила второе место в Кубке конструкторов. Впереди финал в Абу-Даби.</p>
+        <p class="section-sub">Антонелли — чемпион мира с 10 победами. Mercedes выиграла Кубок конструкторов, Ferrari — вторая, а Red Bull опередила McLaren всего на одно очко в борьбе за третье место.</p>
       </div>
 
       <div class="standings-grid">
@@ -1474,10 +1721,10 @@ function standingsSlide() {
       </div>
 
       <div class="next-race">
-        <span class="next-race-label">Следующий этап</span>
+        <span class="next-race-label">Последний этап</span>
         <b>Абу-Даби</b>
         <span>6 декабря</span>
-        <span class="next-race-note">Данные: сезон-2026, Википедия · обновлено 3 декабря 2026</span>
+        <span class="next-race-note">Победа Ферстаппена; Антонелли — 3-й и чемпион мира. Данные: formula1.com · обновлено 13 декабря 2026</span>
       </div>
     </div>
   </section>`;
@@ -1647,7 +1894,7 @@ function openDriver(teamId, n) {
           <div class="dm-compare" aria-hidden="true"><i style="width:${share}%"></i></div>
           <div class="dm-mate-row"><b>${mate.name}</b><span>${mate.pts}</span></div>
         </div>
-        <p class="dm-foot-note">${team.name} · сезон-2026<br />после 22 из 23 этапов</p>
+        <p class="dm-foot-note">${team.name} · сезон-2026<br />сезон завершён · 23 из 23 этапов</p>
       </footer>` : ""}
     </div>`;
 
